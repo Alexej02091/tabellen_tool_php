@@ -1,0 +1,137 @@
+/* Filterbox */
+.filter-box {
+    display: flex;
+    gap: 25px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+/* Suchfeld */
+.input-search {
+    width: 200px;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Attributliste */
+.select-attr {
+    width: 200px;
+    height: 200px;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Anzahl pro Seite */
+.select-small {
+    width: 120px;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+.btn-search {
+    padding: 10px 20px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-search:hover {
+    background: #357ac9;
+}
+
+.btn-area {
+    display: flex;
+    align-items: flex-end;
+}
+
+/* Hinweistext */
+.info-text {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+.bulk-action-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.btn-apply-all {
+    padding: 8px 16px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-apply-all:hover {
+    background: #357ac9;
+}
+
+/* Custom Select */
+.custom-select-container {
+    position: relative;
+    width: 220px;
+}
+
+.custom-select-display {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+}
+
+.custom-select-panel {
+    display: none;
+    position: absolute;
+    top: 45px;
+    width: 100%;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.custom-select-search {
+    width: 95%;
+    margin: 8px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.custom-select-options {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.custom-option {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.custom-option:hover {
+    background: #f0f8ff;
+}
+
+
