@@ -64,7 +64,7 @@ $filterWithoutAI = ($_GET["without_ai"] ?? "") === "1";
     <div>
         <label><b>Attribut:</b></label><br>
         <span style="padding:4px 8px; border:1px solid #ccc; border-radius:4px; background:#f7f7f7;">
-            id
+            ID
         </span>
         <p style="font-size:12px; color:#666; margin-top:4px;">
             Es werden nur Tabellen angezeigt, die eine Spalte <code>id</code> besitzen.
@@ -83,7 +83,7 @@ $filterWithoutAI = ($_GET["without_ai"] ?? "") === "1";
             nur ohne AUTO_INCREMENT
         </label>
         <p style="font-size:12px; color:#666; margin-top:8px;">
-            Wenn beide angehakt sind oder beide leer sind, werden alle Tabellen mit <code>id</code> angezeigt.
+            Wenn beide angehakt sind oder beide leer sind, werden alle Tabellen mit <code>ID</code> angezeigt.
         </p>
     </div>
 
@@ -121,8 +121,8 @@ foreach ($datenbanken as $dbName) {
 
         foreach ($spalten as $spalte) {
 
-            // Nur Spalten mit Namen "id" (case-insensitive)
-            if (strtolower($spalte["Field"]) !== "id") {
+            // Nur Spalten mit Namen "ID" (case-insensitive)
+            if ($spalte["Field"] !== "ID") {
                 continue;
             }
 
@@ -178,7 +178,7 @@ $bis = min($start + $perPage, $total);
 </div>
 
 <?php if ($total === 0): ?>
-    <p class="info-text">Es wurden keine Tabellen mit einer <code>id</code>-Spalte gefunden (unter den ausgewählten Filtern).</p>
+    <p class="info-text">Es wurden keine Tabellen mit einer <code>ID</code>-Spalte gefunden (unter den ausgewählten Filtern).</p>
 <?php else: ?>
 
 <!-- FORMULAR FÜR MASSEN-AKTION -->
